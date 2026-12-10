@@ -2,7 +2,7 @@
 class Highbay < Formula
   desc "Build Go services and agents with checkpoints you approve in your browser"
   homepage "https://github.com/goadesign/highbay"
-  version "0.2.0"
+  version "0.3.0"
   license "MIT"
 
   depends_on "git"
@@ -11,25 +11,25 @@ class Highbay < Formula
 
   on_macos do
     on_arm do
-      url "https://github.com/goadesign/highbay/releases/download/v0.2.0/highbay_0.2.0_darwin_arm64.tar.gz"
-      sha256 "ac7bc993a4fca3c78cfbdeb194234193176acfd10ebd29cbfad8407043fb5168"
+      url "https://github.com/goadesign/highbay/releases/download/v0.3.0/highbay_0.3.0_darwin_arm64.tar.gz"
+      sha256 "1da7b57cf1749121d4f737078517b238ed9c0e54b7bb95c5e0b470d03f544bcd"
     end
 
     on_intel do
-      url "https://github.com/goadesign/highbay/releases/download/v0.2.0/highbay_0.2.0_darwin_amd64.tar.gz"
-      sha256 "8ca703c57688b83f61742196dece957a13aae9fab322e7953e525ba55ffbc63d"
+      url "https://github.com/goadesign/highbay/releases/download/v0.3.0/highbay_0.3.0_darwin_amd64.tar.gz"
+      sha256 "b65dbcba33ca0cc7e3d6cad37c3e292ccece7dcee43a8cc87894197319ebaf6d"
     end
   end
 
   on_linux do
     on_arm do
-      url "https://github.com/goadesign/highbay/releases/download/v0.2.0/highbay_0.2.0_linux_arm64.tar.gz"
-      sha256 "1180f93e469b3b710f3d1c0e86585d49f2729a9c6d1acc14c7cd6bea4e4e0078"
+      url "https://github.com/goadesign/highbay/releases/download/v0.3.0/highbay_0.3.0_linux_arm64.tar.gz"
+      sha256 "ed390131b6e09c7d1992e46781891e5f37f3227bf722c6d2e6a0e8337f466441"
     end
 
     on_intel do
-      url "https://github.com/goadesign/highbay/releases/download/v0.2.0/highbay_0.2.0_linux_amd64.tar.gz"
-      sha256 "0a3c6c0e9fd334bde21d5739046cd70f0b31e5d63a8ff24ed844c27ec4f3f327"
+      url "https://github.com/goadesign/highbay/releases/download/v0.3.0/highbay_0.3.0_linux_amd64.tar.gz"
+      sha256 "1063bb861f21f218fc00d55207f1698b9239bcc7ccb4fcd9c65e954be5d80717"
     end
   end
 
