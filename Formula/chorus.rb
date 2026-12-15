@@ -9,23 +9,23 @@ class Chorus < Formula
 
   on_macos do
     on_arm do
-      url "https://github.com/goadesign/chorus/releases/download/v1.11.2/chorus_1.11.2_darwin_arm64.tar.gz"
-      sha256 "4adb0d39e97efa54813cdf43d2c9a2849b31e5ad422b684ff7a630843712a75a"
+      url "https://github.com/goadesign/chorus/releases/download/v1.11.3/chorus_1.11.3_darwin_arm64.tar.gz"
+      sha256 "db0ba80450432e3b7f4f3483e3d883fdafb229c735199ccd74c3bdb784072b7d"
     end
     on_intel do
-      url "https://github.com/goadesign/chorus/releases/download/v1.11.2/chorus_1.11.2_darwin_amd64.tar.gz"
-      sha256 "0e281f243392ab74f2bf6f4e065d863d9f3eb135f7f1bd74522584fad50c6672"
+      url "https://github.com/goadesign/chorus/releases/download/v1.11.3/chorus_1.11.3_darwin_amd64.tar.gz"
+      sha256 "bc4631852e6e32084627bb836c20469cea1abf2bd1265ab537b7df7fd63eac40"
     end
   end
 
   on_linux do
     on_arm do
-      url "https://github.com/goadesign/chorus/releases/download/v1.11.2/chorus_1.11.2_linux_arm64.tar.gz"
-      sha256 "6158420a64da624540973a58dae99adcd0e47c3731f839a099317ed872d9c3f7"
+      url "https://github.com/goadesign/chorus/releases/download/v1.11.3/chorus_1.11.3_linux_arm64.tar.gz"
+      sha256 "6ed5b7a7b000781cbe52d956855bb2688e57cf2810c09c7b1915cfe6567b65d1"
     end
     on_intel do
-      url "https://github.com/goadesign/chorus/releases/download/v1.11.2/chorus_1.11.2_linux_amd64.tar.gz"
-      sha256 "5abda90da192e3b32ed797a0103a593d37539ee2d601745a9a91647aa3007421"
+      url "https://github.com/goadesign/chorus/releases/download/v1.11.3/chorus_1.11.3_linux_amd64.tar.gz"
+      sha256 "862f5155bb22ddbbb014ce547b5342cdf54e0341fc6cc871d384e2153ee1c55c"
     end
   end
 
